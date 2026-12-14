@@ -22,11 +22,12 @@ My recent, verifiable work is mainly my own projects, and I label it that way. W
 
 | Project | What it is | Stage |
 | --- | --- | --- |
-| [ZOLVANE](https://zolvane.com) | My own studio website and service structure for websites, AI automation, cybersecurity and e-commerce, primarily for the Netherlands and Europe | Active founder-led studio; no client results claimed |
-| [SHOPTRIBE](https://shoptribe.eu) | My own WordPress and WooCommerce e-commerce project: store structure, four starting categories, mobile layout, backups and basic cybersecurity configuration | In development; site online, no sales or traffic claimed |
-| Dr. SAM | An AI agent I am directing under ZOLVANE, designed to talk, plan and carry out tasks with tools in Egyptian Arabic, English and Dutch, with approval gates before payments, sending, deleting or publishing | Internal pilot / prototype; not a live product and not serving customers |
-| Dr.Sam Antivirus by ZOLVANE | A local, on-demand file scanner prototype with SHA-256 hashing, heuristics and quarantine/restore, and honest result wording | Beta prototype; not released, no real-time protection |
-| Dr.Sam VPN by ZOLVANE | A local backend and demo prototype covering accounts, WireGuard configuration generation and privacy flows, with mock payments only | In development / demo; not a live VPN, no public users |
+| [ZOLVANE](https://github.com/Eladawy92/zolvane) | My own studio for websites, AI automation, cybersecurity and e-commerce, primarily for the Netherlands and Europe — [zolvane.com](https://zolvane.com) | Active founder-led studio; no client results claimed |
+| [Dr. SAM Agent](https://github.com/Eladawy92/dr-sam-agent) | An original personal AI agent in 8 languages, with voice, chats, goals and approval gates before payments, sending, deleting or publishing | Private pilot, invite-only; not a public product |
+| [Dr.Sam Antivirus](https://github.com/Eladawy92/dr-sam-antivirus) | Cybersecurity web app: selected-file scanning with SHA-256 and heuristics, scam/link checker, privacy and password tools | Web app live; not whole-device or real-time protection |
+| [Dr.Sam VPN](https://github.com/Eladawy92/dr-sam-vpn) | A WireGuard VPN with a native Android beta app and one real European beta server | Closed beta; no public access or payments |
+| [SHOPTRIBE](https://github.com/Eladawy92/shoptribe) | My own WordPress and WooCommerce e-commerce project, four starting categories and clearly labelled partner picks — [shoptribe.eu](https://shoptribe.eu) | Storefront online, in development; no sales claimed |
+| [Maestro Installaties](https://github.com/Eladawy92/maestro-installaties) | Dutch installation company — air conditioning, heat pumps, solar and electrical work — with a WordPress rebuild in preparation | Live website; rebuild not switched live yet |
 
 ## Cybersecurity at ZOLVANE
 
