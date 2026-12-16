@@ -48,7 +48,6 @@ Our cybersecurity practice and work live in [sam-eladawy](https://github.com/Ela
 - Hostinger hosting and domain mailboxes
 - Kali Linux for cybersecurity work
 - Python and SQL
-- AI-assisted research, drafting and prototyping, always with human review
 
 ## How I work
 
